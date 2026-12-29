@@ -2,6 +2,8 @@
 
 # NotionGate (formerly NotionLink)
 
+[![NotionGate 0.8: no browser inside. The Windows app is now a native program written in Rust.](.github/banner-0.8.png)](https://notiongate.app/changelog)
+
 
 [Website](https://notiongate.app/) · [Download](https://github.com/wladermisch/notiongate/releases/latest) · [Support on Ko-fi](https://ko-fi.com/E1E21NYEKB)
 
