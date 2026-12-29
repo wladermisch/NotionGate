@@ -40,7 +40,6 @@ Found a bug or have a feature request?
 If you are looking for the original version (v2), its release remains available for private, non-commercial use under the [license](LICENSE.md):
 👉 **[NotionLink v2 Legacy Release](https://github.com/wladermisch/NotionLink/releases/tag/v2-legacy)**
 I will still work on this to fix issues, please don't hesitate to create an issue.
-Over time I plan to release the newer versions unlocked and open source.
 
 -----
 
