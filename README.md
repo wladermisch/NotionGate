@@ -3,15 +3,13 @@
 # NotionGate (formerly NotionLink)
 
 
-[](https://ko-fi.com/E1E21NYEKB)
-[](https://notiongate.app/)
-[](https://notiongate.app/)
+[Website](https://notiongate.app/) · [Download](https://github.com/wladermisch/notiongate/releases/latest) · [Support on Ko-fi](https://ko-fi.com/E1E21NYEKB)
 
 -----
 
 ### 📖 What is NotionGate?
 
-NotionGate started as a simple OpenSource tool (**NotionLink**) to solve one specific problem: opening local files directly from your Notion workspace.
+NotionGate started as a simple tool (**NotionLink**) to solve one specific problem: opening local files directly from your Notion workspace.
 
 As the project grew, so did the features and the time required for maintenance. To ensure a professional, stable, and long-term development of this tool, I decided to transition to a source-available model. This allows me to focus on high-quality updates, security, and a better user experience.
 
@@ -21,7 +19,7 @@ As the project grew, so did the features and the time required for maintenance. 
 
 You can always find the latest, stable binary in the **[Releases Section](https://github.com/wladermisch/notiongate/releases/)**.
 
-1.  **Download** the `NotionGate_Setup.exe`.
+1.  **Download** the installer: `NotionGate_Setup_v….exe` for Windows or `NotionGate_macOS_v….dmg` for macOS.
 2.  **Install** and log in (Basic plan is free\!).
 3.  **Connect** your local folders to Notion in seconds.
 
@@ -37,12 +35,11 @@ Found a bug or have a feature request?
 
 -----
 
-### 📜 Legacy Version (Open Source)
+### 📜 Legacy Version (v2)
 
-I believe in the roots of this project. If you are looking for the original, open-source version (v2), it remains available for the community:
-👉 **[NotionLink v2 Legacy Source Code](https://github.com/wladermisch/NotionLink/releases/tag/v2-legacy)**
-I will still work on this to fix issues, please dont hesitate to create a issue.
-Over time I plan to release the newer versions unlocked and open source.
+If you are looking for the original version (v2), its release remains available for private, non-commercial use under the [license](LICENSE.md):
+👉 **[NotionLink v2 Legacy Release](https://github.com/wladermisch/NotionLink/releases/tag/v2-legacy)**
+I will still work on this to fix issues, please don't hesitate to create an issue.
 
 -----
 
@@ -50,7 +47,7 @@ Over time I plan to release the newer versions unlocked and open source.
 
 If NotionGate saves you time every day, consider supporting the project. Every coffee helps me pay for servers, code-signing, and further development\!
 
-[](https://ko-fi.com/E1E21NYEKB)
+[Support NotionGate on Ko-fi](https://ko-fi.com/E1E21NYEKB)
 
 -----
 
